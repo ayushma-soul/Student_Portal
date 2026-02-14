@@ -1,0 +1,116 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Dashboard</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <script>
+      if (!localStorage.getItem("user")) {
+        window.location.href = "login.html";
+      }
+    </script>
+
+    <nav class="navbar navbar-dark bg-dark">
+      <div class="container">
+        <a class="navbar-brand">Dashboard</a>
+        <button onclick="logout()" class="btn btn-danger">Logout</button>
+      </div>
+    </nav>
+    <div class="container mt-4">
+      <div
+        class="card p-4 text-white"
+        style="background: linear-gradient(to right, #3498db, #2c3e50)"
+      >
+        <div class="row align-items-center">
+          <div class="col-md-8">
+            <h3>Welcome Back, Student 👋</h3>
+            <p>Manage your academic dashboard efficiently.</p>
+          </div>
+          <div class="col-md-4 text-center">
+            <img
+              src="https://cdn-icons-png.flaticon.com/512/1995/1995574.png"
+              width="120"
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="container mt-4">
+      <div class="row text-center">
+        <div class="col-md-4">
+          <div class="card p-3">
+            <h4>Total Courses</h4>
+            <p id="courseCount">0</p>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-3">
+            <h4>Add Course</h4>
+            <button
+              class="btn btn-primary"
+              data-bs-toggle="modal"
+              data-bs-target="#courseModal"
+            >
+              Add
+            </button>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card p-3">
+            <h4>Search Course</h4>
+            <input
+              type="text"
+              id="search"
+              class="form-control"
+              placeholder="Search..."
+            />
+          </div>
+        </div>
+      </div>
+
+      <hr />
+
+      <div id="courseList" class="row mt-4"></div>
+    </div>
+
+    <div class="modal fade" id="courseModal">
+      <div class="modal-dialog">
+        <div class="modal-content p-3">
+          <h5>Add Course</h5>
+          <input
+            type="text"
+            id="courseName"
+            class="form-control mb-2"
+            placeholder="Course Name"
+          />
+          <input
+            type="number"
+            id="courseCredit"
+            class="form-control mb-2"
+            placeholder="Credit"
+          />
+          <button onclick="addCourse()" class="btn btn-success">Save</button>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-4">
+      <img
+        src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png"
+        class="rounded-circle"
+        width="100"
+      />
+      <h5 class="mt-2">Student Name</h5>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

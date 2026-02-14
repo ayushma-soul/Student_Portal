@@ -1,0 +1,53 @@
+body {
+  background-color: #f4f6f7;
+  font-family: Arial, sans-serif;
+  padding-top: 70px;
+  font-family: "Poppins", sans-serif;
+}
+
+.hero {
+  padding: 100px 0;
+  background: linear-gradient(to right, #2c3e50, #3498db);
+  color: white;
+}
+
+.card {
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.footer {
+  background: #2c3e50;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 50px;
+}
+.hero {
+  height: 90vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+    url("https://images.unsplash.com/photo-1523240795612-9a054b0db644")
+      no-repeat center center/cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.card {
+  transition: transform 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.btn {
+  transition: 0.3s;
+}
+
+.btn:hover {
+  opacity: 0.8;
+}
